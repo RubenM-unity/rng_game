@@ -1,0 +1,157 @@
+{
+  "packs": [
+    {
+      "id": "basic_pack",
+      "name": "Basic Pack",
+      "cost": 100,
+      "cardCount": 3,
+      "art": "assets/ui/pack_basic.png",
+      "color": "#3a3a4a",
+      "accentColor": "#8888aa",
+      "odds": {
+        "npc": 0.50,
+        "common": 0.35,
+        "uncommon": 0.12,
+        "rare": 0.03,
+        "legendary": 0.0,
+        "mythic": 0.0
+      },
+      "description": "A standard pack. Don't expect miracles."
+    },
+    {
+      "id": "warrior_pack",
+      "name": "Warrior Pack",
+      "cost": 300,
+      "cardCount": 4,
+      "art": "assets/ui/pack_warrior.png",
+      "color": "#4a2a0a",
+      "accentColor": "#ff8833",
+      "odds": {
+        "npc": 0.20,
+        "common": 0.40,
+        "uncommon": 0.28,
+        "rare": 0.10,
+        "legendary": 0.02,
+        "mythic": 0.0
+      },
+      "description": "For serious fighters. Real cards inside."
+    },
+    {
+      "id": "elite_pack",
+      "name": "Elite Pack",
+      "cost": 800,
+      "cardCount": 5,
+      "art": "assets/ui/pack_elite.png",
+      "color": "#0a1a4a",
+      "accentColor": "#4488ff",
+      "odds": {
+        "npc": 0.0,
+        "common": 0.20,
+        "uncommon": 0.40,
+        "rare": 0.30,
+        "legendary": 0.09,
+        "mythic": 0.01
+      },
+      "description": "Rare guaranteed. Something legendary awaits."
+    },
+    {
+      "id": "mythic_pack",
+      "name": "Mythic Pack",
+      "cost": 2500,
+      "cardCount": 5,
+      "art": "assets/ui/pack_mythic.png",
+      "color": "#1a0a2a",
+      "accentColor": "#cc44ff",
+      "odds": {
+        "npc": 0.0,
+        "common": 0.0,
+        "uncommon": 0.15,
+        "rare": 0.45,
+        "legendary": 0.32,
+        "mythic": 0.08
+      },
+      "description": "Only the strongest deserve to open this."
+    }
+  ],
+  "attacks": {
+    "slash": {
+      "id": "slash",
+      "name": "Slash",
+      "energyCost": 10,
+      "baseDamage": 15,
+      "knockback": 8,
+      "description": "A clean horizontal cut.",
+      "icon": "⚔️",
+      "animDuration": 400
+    },
+    "lunge": {
+      "id": "lunge",
+      "name": "Lunge",
+      "energyCost": 18,
+      "baseDamage": 22,
+      "knockback": 18,
+      "description": "A forward thrust with full body weight.",
+      "icon": "🗡️",
+      "animDuration": 500
+    },
+    "jump_slash": {
+      "id": "jump_slash",
+      "name": "Jump Slash",
+      "energyCost": 25,
+      "baseDamage": 30,
+      "knockback": 25,
+      "description": "Leaping overhead strike. High knockback.",
+      "icon": "💥",
+      "animDuration": 700
+    },
+    "spin_sweep": {
+      "id": "spin_sweep",
+      "name": "Spin Sweep",
+      "energyCost": 22,
+      "baseDamage": 20,
+      "knockback": 30,
+      "description": "A full rotation sweep. Massive edge push.",
+      "icon": "🌀",
+      "animDuration": 600
+    },
+    "overhead_smash": {
+      "id": "overhead_smash",
+      "name": "Overhead Smash",
+      "energyCost": 30,
+      "baseDamage": 40,
+      "knockback": 20,
+      "description": "A devastating downward blow.",
+      "icon": "🔨",
+      "animDuration": 800
+    },
+    "shove": {
+      "id": "shove",
+      "name": "Shove",
+      "energyCost": 8,
+      "baseDamage": 5,
+      "knockback": 35,
+      "description": "No style. Pure knockback.",
+      "icon": "👊",
+      "animDuration": 300
+    },
+    "riposte": {
+      "id": "riposte",
+      "name": "Riposte",
+      "energyCost": 15,
+      "baseDamage": 28,
+      "knockback": 15,
+      "description": "Counter after a dodge. Devastating.",
+      "icon": "⚡",
+      "animDuration": 450
+    }
+  },
+  "rarityConfig": {
+    "npc":       { "label": "NPC",       "color": "#777788", "glowColor": "rgba(119,119,136,0.4)" },
+    "common":    { "label": "COMMON",    "color": "#aaaacc", "glowColor": "rgba(170,170,204,0.4)" },
+    "uncommon":  { "label": "UNCOMMON",  "color": "#44dd88", "glowColor": "rgba(68,221,136,0.5)" },
+    "rare":      { "label": "RARE",      "color": "#4488ff", "glowColor": "rgba(68,136,255,0.6)" },
+    "legendary": { "label": "LEGENDARY", "color": "#ffaa00", "glowColor": "rgba(255,170,0,0.7)"  },
+    "mythic":    { "label": "MYTHIC",    "color": "#cc44ff", "glowColor": "rgba(204,68,255,0.8)" },
+    "unknown":   { "label": "???",       "color": "#ffffff", "glowColor": "rgba(255,255,255,0.9)" }
+  }
+}

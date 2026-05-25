@@ -1,0 +1,3 @@
+Drop boss images in this folder.
+Name them exactly matching the boss's "id" field + .png
+Example: apex_dreadlord.png, iron_warlord.png
